@@ -1,16 +1,13 @@
-## Hi there 👋
+# Jiwoong Yu
 
-<!--
-**Jiwoong-Yu/Jiwoong-Yu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a PhD student majoring in biostatistics.
 
-Here are some ideas to get you started:
+# Affiliation
+Graduate school of public health, Seoul national university
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Research interest
+- Causal inference
+- Data analysis in the era of AI
+
+# Contact
+museum03@snu.ac.kr
