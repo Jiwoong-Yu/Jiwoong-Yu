@@ -2,12 +2,12 @@
 
 I'm a PhD student majoring in biostatistics.
 
-# Affiliation
+## Affiliation
 Graduate school of public health, Seoul national university
 
-# Research interest
+## Research interest
 - Causal inference
 - Data analysis in the era of AI
 
-# Contact
+## Contact
 museum03@snu.ac.kr
